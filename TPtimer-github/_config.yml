@@ -1,0 +1,8 @@
+title: TP Pulse Timer on Arduino Uno with OpenPLC
+description: A Ladder Diagram TP (pulse) timer that switches an output ON for exactly 5 seconds, running on an Arduino Uno R3 as a PLC.
+theme: jekyll-theme-cayman
+
+# Don't publish the OpenPLC project folder or build output as web pages
+exclude:
+  - TP_Timer/
+  - "**/build/"
